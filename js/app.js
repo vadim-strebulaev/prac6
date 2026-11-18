@@ -10,27 +10,32 @@ function toggleTheme() {
 }
 themeToggle.addEventListener('click', toggleTheme);
 
-// INCIDENT D08: the window is opened, but not in a modal state.
+// Нативный диалог сам ограничивает фокус и возвращает его после закрытия.
 for (const trigger of document.querySelectorAll('#open-dialog, [data-open-dialog]')) {
-  trigger.addEventListener('click', () => dialog.show());
+  trigger.addEventListener('click', () => dialog.showModal());
 }
 
 const form = document.querySelector('#demo-form');
+const messages = {
+  'user-name': ['Укажите имя для сохранения изменений', 'Введите имя сотрудника.'],
+  'user-email': ['Мы отправим подтверждение на эту почту', 'Введите корректный адрес электронной почты.']
+};
+function validate(input) {
+  const invalid = !input.checkValidity();
+  input.setAttribute('aria-invalid', String(invalid));
+  document.getElementById(input.getAttribute('aria-describedby')).textContent = messages[input.id][invalid ? 1 : 0];
+  return !invalid;
+}
 for (const input of form.querySelectorAll('input[required]')) {
-  input.addEventListener('blur', () => input.setAttribute('aria-invalid', String(!input.checkValidity())));
-  input.addEventListener('input', () => {
-    if (input.hasAttribute('aria-invalid')) input.setAttribute('aria-invalid', String(!input.checkValidity()));
-  });
+  input.addEventListener('blur', () => validate(input));
+  input.addEventListener('input', () => { if (input.hasAttribute('aria-invalid')) validate(input); });
 }
 form.addEventListener('submit', (event) => {
   event.preventDefault();
-  let hasErrors = false;
-  for (const input of form.querySelectorAll('input[required]')) {
-    const invalid = !input.checkValidity();
-    input.setAttribute('aria-invalid', String(invalid));
-    if (invalid) hasErrors = true;
-  }
-  document.querySelector('#form-feedback').textContent = hasErrors ? 'Исправьте поля формы.' : 'Данные прошли проверку.';
+  const inputs = [...form.querySelectorAll('input[required]')];
+  const valid = inputs.map(validate).every(Boolean);
+  document.querySelector('#form-feedback').textContent = valid ? 'Данные прошли проверку.' : 'Исправьте поля формы.';
+  if (!valid) inputs.find(input => input.getAttribute('aria-invalid') === 'true').focus();
 });
 
 const alerts = document.querySelector('.alerts-stack');
