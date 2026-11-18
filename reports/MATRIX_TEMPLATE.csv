@@ -1,15 +1,75 @@
-Компонент;Вариант;Состояние;Тема;Ширина_px;Ожидаемое поведение;Факт_до;Факт_после;Статус_OK_FAIL;Доказательство
-button;primary;default;light;1440;;;;;
-button;primary;focus-visible;dark;375;;;;;
-button;danger;hover;light;768;;;;;
-button;secondary;disabled;dark;320;;;;;
-field;email;untouched-invalid;light;1440;;;;;
-field;email;invalid-after-blur;dark;375;;;;;
-card;featured;long-text;light;320;;;;;
-card;default;nested-alert;dark;375;;;;;
-tag;danger;static;light;375;;;;;
-alert;warning;dark-contrast;dark;375;;;;;
-switch;enabled;keyboard-space;light;375;;;;;
-switch;disabled;tab-skip;dark;375;;;;;
-dialog;open;modal-focus;light;1024;;;;;
-dialog;closed;escape-focus-return;dark;375;;;;;
+﻿Компонент;Вариант;Состояние;Тема;Ширина_px;Ожидаемое поведение;Факт_после;Статус_OK_FAIL;Доказательство
+layout;все компоненты;overflow;light;320;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;light;375;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;light;768;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;light;1024;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;light;1440;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;light;1920;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+button;primary;default;light;375;Вариант виден и имеет высоту;соответствует;OK;tests/verification.cjs
+button;primary;focus-visible;light;375;Клавиатурный фокус имеет outline;соответствует;OK;tests/verification.cjs
+button;secondary;default;light;375;Вариант виден и имеет высоту;соответствует;OK;tests/verification.cjs
+button;secondary;focus-visible;light;375;Клавиатурный фокус имеет outline;соответствует;OK;tests/verification.cjs
+button;ghost;default;light;375;Вариант виден и имеет высоту;соответствует;OK;tests/verification.cjs
+button;ghost;focus-visible;light;375;Клавиатурный фокус имеет outline;соответствует;OK;tests/verification.cjs
+button;danger;default;light;375;Вариант виден и имеет высоту;соответствует;OK;tests/verification.cjs
+button;danger;focus-visible;light;375;Клавиатурный фокус имеет outline;соответствует;OK;tests/verification.cjs
+button;primary;disabled;light;375;Нативная кнопка недоступна;соответствует;OK;tests/verification.cjs
+field;email;untouched;light;375;До взаимодействия aria-invalid отсутствует;соответствует;OK;tests/verification.cjs
+field;email;invalid;light;375;После blur выставляется ошибка;соответствует;OK;tests/verification.cjs
+field;email;message;light;375;Подсказка объясняет ошибку;соответствует;OK;tests/verification.cjs
+field;email;valid;light;375;После исправления ошибка снята;соответствует;OK;tests/verification.cjs
+card;nested alert;ownership;light;375;Текст уведомления не получает размер текста карточки;соответствует;OK;tests/verification.cjs
+card;featured;long title;light;375;Заголовок не шире карточки;соответствует;OK;tests/verification.cjs
+tag;neutral;static;light;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
+alert;info;visible;light;375;Уведомление видно с заданным фоном;соответствует;OK;tests/verification.cjs
+tag;success;static;light;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
+alert;success;visible;light;375;Уведомление видно с заданным фоном;соответствует;OK;tests/verification.cjs
+tag;warning;static;light;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
+alert;warning;visible;light;375;Уведомление видно с заданным фоном;соответствует;OK;tests/verification.cjs
+tag;danger;static;light;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
+alert;danger;visible;light;375;Уведомление видно с заданным фоном;соответствует;OK;tests/verification.cjs
+alert;info;dismiss;light;375;После закрытия осталось 3 уведомления;соответствует;OK;tests/verification.cjs
+alert;all;restore;light;375;Кнопка восстанавливает 4 уведомления;соответствует;OK;tests/verification.cjs
+switch;off;focus;light;375;Нативный checkbox получает фокус;соответствует;OK;tests/verification.cjs
+switch;on;Space;light;375;Пробел включает checkbox;соответствует;OK;tests/verification.cjs
+switch;disabled;disabled;light;375;Заблокированный checkbox отключён;соответствует;OK;tests/verification.cjs
+dialog;open;modal;light;375;Открыт нативный модальный диалог;соответствует;OK;tests/verification.cjs
+dialog;closed;focus return;light;375;Escape закрывает окно и возвращает фокус;соответствует;OK;tests/verification.cjs
+legacy;widget;visible;light;375;Виджет и его кнопка сохранены;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;dark;320;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;dark;375;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;dark;768;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;dark;1024;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;dark;1440;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+layout;все компоненты;overflow;dark;1920;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
+button;primary;default;dark;375;Вариант виден и имеет высоту;соответствует;OK;tests/verification.cjs
+button;primary;focus-visible;dark;375;Клавиатурный фокус имеет outline;соответствует;OK;tests/verification.cjs
+button;secondary;default;dark;375;Вариант виден и имеет высоту;соответствует;OK;tests/verification.cjs
+button;secondary;focus-visible;dark;375;Клавиатурный фокус имеет outline;соответствует;OK;tests/verification.cjs
+button;ghost;default;dark;375;Вариант виден и имеет высоту;соответствует;OK;tests/verification.cjs
+button;ghost;focus-visible;dark;375;Клавиатурный фокус имеет outline;соответствует;OK;tests/verification.cjs
+button;danger;default;dark;375;Вариант виден и имеет высоту;соответствует;OK;tests/verification.cjs
+button;danger;focus-visible;dark;375;Клавиатурный фокус имеет outline;соответствует;OK;tests/verification.cjs
+button;primary;disabled;dark;375;Нативная кнопка недоступна;соответствует;OK;tests/verification.cjs
+field;email;untouched;dark;375;До взаимодействия aria-invalid отсутствует;соответствует;OK;tests/verification.cjs
+field;email;invalid;dark;375;После blur выставляется ошибка;соответствует;OK;tests/verification.cjs
+field;email;message;dark;375;Подсказка объясняет ошибку;соответствует;OK;tests/verification.cjs
+field;email;valid;dark;375;После исправления ошибка снята;соответствует;OK;tests/verification.cjs
+card;nested alert;ownership;dark;375;Текст уведомления не получает размер текста карточки;соответствует;OK;tests/verification.cjs
+card;featured;long title;dark;375;Заголовок не шире карточки;соответствует;OK;tests/verification.cjs
+tag;neutral;static;dark;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
+alert;info;visible;dark;375;Уведомление видно с заданным фоном;соответствует;OK;tests/verification.cjs
+tag;success;static;dark;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
+alert;success;visible;dark;375;Уведомление видно с заданным фоном;соответствует;OK;tests/verification.cjs
+tag;warning;static;dark;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
+alert;warning;visible;dark;375;Уведомление видно с заданным фоном;соответствует;OK;tests/verification.cjs
+tag;danger;static;dark;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
+alert;danger;visible;dark;375;Уведомление видно с заданным фоном;соответствует;OK;tests/verification.cjs
+alert;info;dismiss;dark;375;После закрытия осталось 3 уведомления;соответствует;OK;tests/verification.cjs
+alert;all;restore;dark;375;Кнопка восстанавливает 4 уведомления;соответствует;OK;tests/verification.cjs
+switch;off;focus;dark;375;Нативный checkbox получает фокус;соответствует;OK;tests/verification.cjs
+switch;on;Space;dark;375;Пробел включает checkbox;соответствует;OK;tests/verification.cjs
+switch;disabled;disabled;dark;375;Заблокированный checkbox отключён;соответствует;OK;tests/verification.cjs
+dialog;open;modal;dark;375;Открыт нативный модальный диалог;соответствует;OK;tests/verification.cjs
+dialog;closed;focus return;dark;375;Escape закрывает окно и возвращает фокус;соответствует;OK;tests/verification.cjs
+legacy;widget;visible;dark;375;Виджет и его кнопка сохранены;соответствует;OK;tests/verification.cjs
