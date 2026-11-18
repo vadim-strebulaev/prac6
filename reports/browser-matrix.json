@@ -212,6 +212,17 @@
     ],
     [
       "card",
+      "long content",
+      "stress 200/100",
+      "light",
+      375,
+      "Длинные слова в карточке и кнопке не вызывают overflow",
+      "соответствует",
+      "OK",
+      "tests/verification.cjs"
+    ],
+    [
+      "card",
       "nested alert",
       "ownership",
       "light",
@@ -404,6 +415,17 @@
       "light",
       375,
       "Виджет и его кнопка сохранены",
+      "соответствует",
+      "OK",
+      "tests/verification.cjs"
+    ],
+    [
+      "card",
+      "long content",
+      "stress 200/100",
+      "light",
+      320,
+      "Длинные слова в карточке и кнопке не вызывают overflow",
       "соответствует",
       "OK",
       "tests/verification.cjs"
@@ -619,6 +641,17 @@
     ],
     [
       "card",
+      "long content",
+      "stress 200/100",
+      "dark",
+      375,
+      "Длинные слова в карточке и кнопке не вызывают overflow",
+      "соответствует",
+      "OK",
+      "tests/verification.cjs"
+    ],
+    [
+      "card",
       "nested alert",
       "ownership",
       "dark",
@@ -811,6 +844,17 @@
       "dark",
       375,
       "Виджет и его кнопка сохранены",
+      "соответствует",
+      "OK",
+      "tests/verification.cjs"
+    ],
+    [
+      "card",
+      "long content",
+      "stress 200/100",
+      "dark",
+      320,
+      "Длинные слова в карточке и кнопке не вызывают overflow",
       "соответствует",
       "OK",
       "tests/verification.cjs"

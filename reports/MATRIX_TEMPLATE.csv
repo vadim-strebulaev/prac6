@@ -18,6 +18,7 @@ field;email;untouched;light;375;До взаимодействия aria-invalid �
 field;email;invalid;light;375;После blur выставляется ошибка;соответствует;OK;tests/verification.cjs
 field;email;message;light;375;Подсказка объясняет ошибку;соответствует;OK;tests/verification.cjs
 field;email;valid;light;375;После исправления ошибка снята;соответствует;OK;tests/verification.cjs
+card;long content;stress 200/100;light;375;Длинные слова в карточке и кнопке не вызывают overflow;соответствует;OK;tests/verification.cjs
 card;nested alert;ownership;light;375;Текст уведомления не получает размер текста карточки;соответствует;OK;tests/verification.cjs
 card;featured;long title;light;375;Заголовок не шире карточки;соответствует;OK;tests/verification.cjs
 tag;neutral;static;light;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
@@ -36,6 +37,7 @@ switch;disabled;disabled;light;375;Заблокированный checkbox от�
 dialog;open;modal;light;375;Открыт нативный модальный диалог;соответствует;OK;tests/verification.cjs
 dialog;closed;focus return;light;375;Escape закрывает окно и возвращает фокус;соответствует;OK;tests/verification.cjs
 legacy;widget;visible;light;375;Виджет и его кнопка сохранены;соответствует;OK;tests/verification.cjs
+card;long content;stress 200/100;light;320;Длинные слова в карточке и кнопке не вызывают overflow;соответствует;OK;tests/verification.cjs
 layout;все компоненты;overflow;dark;320;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
 layout;все компоненты;overflow;dark;375;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
 layout;все компоненты;overflow;dark;768;Ширина страницы не превышает viewport;соответствует;OK;tests/verification.cjs
@@ -55,6 +57,7 @@ field;email;untouched;dark;375;До взаимодействия aria-invalid о
 field;email;invalid;dark;375;После blur выставляется ошибка;соответствует;OK;tests/verification.cjs
 field;email;message;dark;375;Подсказка объясняет ошибку;соответствует;OK;tests/verification.cjs
 field;email;valid;dark;375;После исправления ошибка снята;соответствует;OK;tests/verification.cjs
+card;long content;stress 200/100;dark;375;Длинные слова в карточке и кнопке не вызывают overflow;соответствует;OK;tests/verification.cjs
 card;nested alert;ownership;dark;375;Текст уведомления не получает размер текста карточки;соответствует;OK;tests/verification.cjs
 card;featured;long title;dark;375;Заголовок не шире карточки;соответствует;OK;tests/verification.cjs
 tag;neutral;static;dark;375;Метка видима и не притворяется кнопкой;соответствует;OK;tests/verification.cjs
@@ -73,3 +76,4 @@ switch;disabled;disabled;dark;375;Заблокированный checkbox отк
 dialog;open;modal;dark;375;Открыт нативный модальный диалог;соответствует;OK;tests/verification.cjs
 dialog;closed;focus return;dark;375;Escape закрывает окно и возвращает фокус;соответствует;OK;tests/verification.cjs
 legacy;widget;visible;dark;375;Виджет и его кнопка сохранены;соответствует;OK;tests/verification.cjs
+card;long content;stress 200/100;dark;320;Длинные слова в карточке и кнопке не вызывают overflow;соответствует;OK;tests/verification.cjs
