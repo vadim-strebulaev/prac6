@@ -8,6 +8,11 @@
   --color-accent: #3659d9;
   --color-accent-hover: #2344be;
   --color-accent-ink: #ffffff;
+  --color-danger-button: #b42336;
+  --color-danger-button-hover: #971d2a;
+  --color-danger-button-ink: #ffffff;
+  --color-switch-off: #718096;
+  --color-switch-thumb: #ffffff;
   --color-focus: #e8791a;
   --color-danger: #bb283a;
   --color-danger-bg: #fff0f2;
@@ -35,6 +40,11 @@
   --color-accent: #90a6ff;
   --color-accent-hover: #b0befd;
   --color-accent-ink: #0c1834;
+  --color-danger-button: #ff9dab;
+  --color-danger-button-hover: #ffc1ca;
+  --color-danger-button-ink: #38101a;
+  --color-switch-off: #718096;
+  --color-switch-thumb: #ffffff;
   --color-focus: #ffc27c;
   --color-danger: #ff9dab;
   --color-danger-bg: #572635;
